@@ -1,0 +1,8 @@
+.wpcfp_form .field_default {
+    padding: 5px;
+}
+.wpcfp_form .form_message.active {
+    border: 1px solid black;
+    padding: 5px 10px;
+    margin-top: 20px;
+}
